@@ -1,0 +1,10 @@
+# Streamlit app dependencies
+streamlit
+pandas
+scikit-learn
+xgboost
+shap
+matplotlib
+joblib
+reportlab
+
